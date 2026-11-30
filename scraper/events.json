@@ -1,174 +1,6 @@
 {
-  "scraped_at": "2026-11-29T15:17:33Z",
+  "scraped_at": "2026-11-30T18:45:14Z",
   "events": [
-    {
-      "id": "arena-cineplex-repertoar-za-nedelju-29",
-      "title": "Arena Cineplex – repertoar za nedelju",
-      "category": "Film",
-      "date": "2026-11-29",
-      "time": "10:00",
-      "location": "Arena Cineplex",
-      "url": "https://www.mojnovisad.com/navigator/arena-cineplex-repertoar-za-nedelju-29/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/07/arena-cineplex-300x200.jpg",
-      "lat": 45.2539853,
-      "lng": 19.8454491
-    },
-    {
-      "id": "kultura-za-zdravlje-kultura-na-recept-5",
-      "title": "Kultura za zdravlje – Kultura na recept",
-      "category": "Radionica",
-      "date": "2026-11-29",
-      "time": "10:30",
-      "location": "Galerija Matice srpske",
-      "url": "https://www.mojnovisad.com/navigator/kultura-za-zdravlje-kultura-na-recept-5/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/Култура-на-рецепт-1-300x117.jpg",
-      "lat": 45.2525077,
-      "lng": 19.8457366
-    },
-    {
-      "id": "jezic-zozo-7",
-      "title": "Ježić Žožo",
-      "category": "Predstava",
-      "date": "2026-11-29",
-      "time": "11:00",
-      "location": "Pozorište mladih",
-      "url": "https://www.mojnovisad.com/navigator/jezic-zozo-7/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/09/1788517027jezic_zozo-300x200.jpg",
-      "lat": 45.2552685,
-      "lng": 19.8488543
-    },
-    {
-      "id": "dan-s-velikim-d",
-      "title": "Dan s velikim D",
-      "category": "Predstava",
-      "date": "2026-11-29",
-      "time": "12:00",
-      "location": "SPENS - Sportski i poslovni centar Vojvodina",
-      "url": "https://www.mojnovisad.com/navigator/dan-s-velikim-d/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/920379277_1769229361871991_5505535613807122943_n-225x300.jpg",
-      "lat": 45.2471273,
-      "lng": 19.8454852
-    },
-    {
-      "id": "cineplexx-novi-sad-repertoar-za-nedelju-31",
-      "title": "Cineplexx Novi Sad – repertoar za nedelju",
-      "category": "Film",
-      "date": "2026-11-29",
-      "time": "12:00",
-      "location": "Cineplexx Promenada",
-      "url": "https://www.mojnovisad.com/navigator/cineplexx-novi-sad-repertoar-za-nedelju-31/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/Tri-nedelje-posle-1-213x300.jpg",
-      "lat": 45.245598,
-      "lng": 19.842786
-    },
-    {
-      "id": "kustosko-vodenje-kroz-izlozbu-aksentije-marodic-u-potrazi-za-vecnom-lepotom-21",
-      "title": "Kustosko vođenje kroz izložbu “Aksentije Marodić. U potrazi za večnom lepotom”",
-      "category": "Izložba",
-      "date": "2026-11-29",
-      "time": "13:00",
-      "location": "Galerija Matice srpske",
-      "url": "https://www.mojnovisad.com/navigator/kustosko-vodenje-kroz-izlozbu-aksentije-marodic-u-potrazi-za-vecnom-lepotom-21/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/Aksentije-Marodic-Arhangel-Mihailo-ubija-Satanu-1880-Manastir-Privina-glava-200x300.jpg",
-      "lat": 45.2525077,
-      "lng": 19.8457366
-    },
-    {
-      "id": "kultura-za-zdravlje-kultura-na-recept-6",
-      "title": "Kultura za zdravlje – Kultura na recept",
-      "category": "Radionica",
-      "date": "2026-11-29",
-      "time": "15:30",
-      "location": "Galerija Matice srpske",
-      "url": "https://www.mojnovisad.com/navigator/kultura-za-zdravlje-kultura-na-recept-6/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/Култура-на-рецепт-1-300x117.jpg",
-      "lat": 45.2525077,
-      "lng": 19.8457366
-    },
-    {
-      "id": "obrt-fest-razmena-knjiga-kratki-filmovi-za-vikend-u-kineskoj-cetvrti",
-      "title": "OBRT fest – Razmena knjiga, kratki filmovi za vikend u Kineskoj četvrti",
-      "category": "Festival",
-      "date": "2026-11-29",
-      "time": "16:00",
-      "location": "Kineska četvrt - Kreativni distrikt",
-      "url": "https://www.mojnovisad.com/navigator/obrt-fest-razmena-knjiga-kratki-filmovi-za-vikend-u-kineskoj-cetvrti/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/OBRT-fest-vizual-300x169.png",
-      "lat": null,
-      "lng": null
-    },
-    {
-      "id": "kustosko-vodenje-kroz-izlozbu-aksentije-marodic-u-potrazi-za-vecnom-lepotom-23",
-      "title": "Kustosko vođenje kroz izložbu “Aksentije Marodić. U potrazi za večnom lepotom”",
-      "category": "Izložba",
-      "date": "2026-11-29",
-      "time": "17:00",
-      "location": "Galerija Matice srpske",
-      "url": "https://www.mojnovisad.com/navigator/kustosko-vodenje-kroz-izlozbu-aksentije-marodic-u-potrazi-za-vecnom-lepotom-23/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/Aksentije-Marodic-Sveti-arhangel-Gavrilo-1870-1890-200x300.jpg",
-      "lat": 45.2525077,
-      "lng": 19.8457366
-    },
-    {
-      "id": "ljudi-3",
-      "title": "Ljudi",
-      "category": "Predstava",
-      "date": "2026-11-29",
-      "time": "19:00",
-      "location": "Akademija umetnosti Novi Sad",
-      "url": "https://www.mojnovisad.com/navigator/ljudi-3/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/ljudi-2911-820-300x114.jpg",
-      "lat": 45.2586774,
-      "lng": 19.8437659
-    },
-    {
-      "id": "projekcija-filma-nepoznata-devojka-u-okviru-kampanje-16-dana-aktivizma-protiv-nasilja-nad-zenama",
-      "title": "Projekcija filma “Nepoznata devojka” u okviru kampanje “16 dana aktivizma protiv nasilja nad ženama”",
-      "category": "Film",
-      "date": "2026-11-29",
-      "time": "19:00",
-      "location": "SKCNS nova zgrada",
-      "url": "https://www.mojnovisad.com/navigator/projekcija-filma-nepoznata-devojka-u-okviru-kampanje-16-dana-aktivizma-protiv-nasilja-nad-zenama/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/SKCNS-FILM-WEB-1-300x175.png",
-      "lat": null,
-      "lng": null
-    },
-    {
-      "id": "pazi-sta-zelis",
-      "title": "Pazi šta želiš",
-      "category": "Predstava",
-      "date": "2026-11-29",
-      "time": "20:00",
-      "location": "Naftna industrija Srbije",
-      "url": "https://www.mojnovisad.com/navigator/pazi-sta-zelis/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/10/pazi-sta-zelis-820-300x114.jpg",
-      "lat": 45.2419788,
-      "lng": 19.8412391
-    },
-    {
-      "id": "autorizacija-6",
-      "title": "Autorizacija",
-      "category": "Predstava",
-      "date": "2026-11-29",
-      "time": "20:00",
-      "location": "Pozorište mladih",
-      "url": "https://www.mojnovisad.com/navigator/autorizacija-6/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/04/Autorizacija_plakat-1-300x218.png",
-      "lat": 45.2552685,
-      "lng": 19.8488543
-    },
-    {
-      "id": "mjuzikl-san-letnje-noci-a-i-b-strana",
-      "title": "Mjuzikl San letnje noći (A i B strana)",
-      "category": "Predstava",
-      "date": "2026-11-29",
-      "time": "20:00",
-      "location": "Novi Sad",
-      "url": "https://www.mojnovisad.com/navigator/mjuzikl-san-letnje-noci-a-i-b-strana/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/san-letnje-noci-820-300x114.jpg",
-      "lat": 45.26553,
-      "lng": 19.8293059
-    },
     {
       "id": "nova-hemijska-avantura-na-pmf-u-tajna-belog-mantila-projekat-katalizator",
       "title": "Nova hemijska avantura na PMF-u – “Tajna belog mantila: projekat KATALIZATOR”",
@@ -302,18 +134,6 @@
       "lng": null
     },
     {
-      "id": "giotis-damianidis-ilia-belorukov-aleksandar-skoric",
-      "title": "Giotis Damianidis/Ilia Belorukov/Aleksandar Škorić",
-      "category": "Koncert",
-      "date": "2026-11-30",
-      "time": "21:00",
-      "location": "Omladinski centar CK13 (Crna kuća)",
-      "url": "https://www.mojnovisad.com/navigator/giotis-damianidis-ilia-belorukov-aleksandar-skoric/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/Daminadisi-300x158.png",
-      "lat": 45.258309,
-      "lng": 19.839698
-    },
-    {
       "id": "roditelj-prvih-sest-godina-6",
       "title": "Roditelj: prvih šest godina",
       "category": "Predstava",
@@ -324,6 +144,18 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/09/roditelj-p6g-snp2-300x200.jpg",
       "lat": 45.2553613,
       "lng": 19.8430384
+    },
+    {
+      "id": "giotis-damianidis-ilia-belorukov-aleksandar-skoric",
+      "title": "Giotis Damianidis/Ilia Belorukov/Aleksandar Škorić",
+      "category": "Koncert",
+      "date": "2026-11-30",
+      "time": "21:00",
+      "location": "Omladinski centar CK13 (Crna kuća)",
+      "url": "https://www.mojnovisad.com/navigator/giotis-damianidis-ilia-belorukov-aleksandar-skoric/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/Daminadisi-300x158.png",
+      "lat": 45.258309,
+      "lng": 19.839698
     },
     {
       "id": "cineplexx-novi-sad-repertoar-za-utorak-34",
@@ -338,16 +170,16 @@
       "lng": 19.842786
     },
     {
-      "id": "koncert-milun-sunjevaric-gitara",
-      "title": "Koncert Milun Šunjevarić, gitara",
-      "category": "Koncert",
+      "id": "promocija-knjige-ne-talasaj-lejle-hadzimesic",
+      "title": "Promocija Knjige „Ne Talasaj“ Lejle Hadžimešić",
+      "category": "Knjiga",
       "date": "2026-12-01",
-      "time": "19:00",
-      "location": "Muzej Vojvodine",
-      "url": "https://www.mojnovisad.com/navigator/koncert-milun-sunjevaric-gitara/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/Milun-Sunjevaric-Facebook-event-300x169.png",
-      "lat": 45.2564709,
-      "lng": 19.8514492
+      "time": "18:00",
+      "location": "Bulevar Books",
+      "url": "https://www.mojnovisad.com/navigator/promocija-knjige-ne-talasaj-lejle-hadzimesic/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/935726526_1107716128941878_7386766826396362151_n-243x300.jpg",
+      "lat": 45.25322,
+      "lng": 19.8454445
     },
     {
       "id": "nora",
@@ -360,6 +192,18 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/thumb_66208_270_380_0_0_crop-213x300.jpg",
       "lat": 45.2577191,
       "lng": 19.8415872
+    },
+    {
+      "id": "koncert-milun-sunjevaric-gitara",
+      "title": "Koncert Milun Šunjevarić, gitara",
+      "category": "Koncert",
+      "date": "2026-12-01",
+      "time": "19:00",
+      "location": "Muzej Vojvodine",
+      "url": "https://www.mojnovisad.com/navigator/koncert-milun-sunjevaric-gitara/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/Milun-Sunjevaric-Facebook-event-300x169.png",
+      "lat": 45.2564709,
+      "lng": 19.8514492
     },
     {
       "id": "arsenik-i-stare-cipke-8",
@@ -506,18 +350,6 @@
       "lng": 19.8430384
     },
     {
-      "id": "behemot",
-      "title": "Behemot!",
-      "category": "Film",
-      "date": "2026-12-03",
-      "time": "20:00",
-      "location": "KC \"Mladost\"",
-      "url": "https://www.mojnovisad.com/navigator/behemot/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/970-X-250-300x77.jpg",
-      "lat": null,
-      "lng": null
-    },
-    {
       "id": "drz-ne-daj-11",
       "title": "Drž’ ne daj",
       "category": "Predstava",
@@ -540,6 +372,18 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/frajle_0312_820-300x114.jpg",
       "lat": 45.2521551,
       "lng": 19.8638279
+    },
+    {
+      "id": "behemot",
+      "title": "Behemot!",
+      "category": "Film",
+      "date": "2026-12-03",
+      "time": "20:00",
+      "location": "KC \"Mladost\"",
+      "url": "https://www.mojnovisad.com/navigator/behemot/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/970-X-250-300x77.jpg",
+      "lat": null,
+      "lng": null
     },
     {
       "id": "boris-rezak-3",
@@ -590,18 +434,6 @@
       "lng": null
     },
     {
-      "id": "radionica-na-temu-kako-snimiti-film-bez-novca",
-      "title": "Radionica na temu: “Kako snimiti film bez novca?”",
-      "category": "Radionica",
-      "date": "2026-12-04",
-      "time": "19:00",
-      "location": "Kutak za kulturu - Slana bara",
-      "url": "https://www.mojnovisad.com/navigator/radionica-na-temu-kako-snimiti-film-bez-novca/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/olga.jpg",
-      "lat": null,
-      "lng": null
-    },
-    {
       "id": "festival-studentkog-pozorista-akademije-umetnosti-novi-sad",
       "title": "Festival studentkog pozorišta Akademije umetnosti Novi Sad",
       "category": "Festival",
@@ -614,6 +446,18 @@
       "lng": 19.8415872
     },
     {
+      "id": "radionica-na-temu-kako-snimiti-film-bez-novca",
+      "title": "Radionica na temu: “Kako snimiti film bez novca?”",
+      "category": "Radionica",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "location": "Kutak za kulturu - Slana bara",
+      "url": "https://www.mojnovisad.com/navigator/radionica-na-temu-kako-snimiti-film-bez-novca/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/olga.jpg",
+      "lat": null,
+      "lng": null
+    },
+    {
       "id": "poslednji-balkanski-vampir-4",
       "title": "Poslednji balkanski vampir",
       "category": "Predstava",
@@ -624,18 +468,6 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/04/59069-poslednji-balkanski-vampir-snp-300x200.jpg",
       "lat": 45.2553613,
       "lng": 19.8430384
-    },
-    {
-      "id": "ebenezer-bozicna-prica",
-      "title": "Ebenezer – Božićna priča",
-      "category": "Film",
-      "date": "2026-12-04",
-      "time": "20:00",
-      "location": "KC \"Mladost\"",
-      "url": "https://www.mojnovisad.com/navigator/ebenezer-bozicna-prica/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/Ebenezer-fb-cover-300x132.png",
-      "lat": null,
-      "lng": null
     },
     {
       "id": "letu-stuke-2",
@@ -660,6 +492,18 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/elektricni_orgazam_0412_820-300x114.jpg",
       "lat": 45.2375526,
       "lng": 19.8421486
+    },
+    {
+      "id": "ebenezer-bozicna-prica",
+      "title": "Ebenezer – Božićna priča",
+      "category": "Film",
+      "date": "2026-12-04",
+      "time": "20:00",
+      "location": "KC \"Mladost\"",
+      "url": "https://www.mojnovisad.com/navigator/ebenezer-bozicna-prica/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/Ebenezer-fb-cover-300x132.png",
+      "lat": null,
+      "lng": null
     },
     {
       "id": "solo-show-normala-komuna-concept",
@@ -739,11 +583,11 @@
       "category": "Festival",
       "date": "2026-12-05",
       "time": "12:00",
-      "location": "Novi Sad",
+      "location": "Kunst, Železnička 4, Novi Sad",
       "url": "https://www.mojnovisad.com/navigator/kunst-popupparty/",
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/26-12-kunst-flajer-239x300.jpg",
-      "lat": 45.26553,
-      "lng": 19.8293059
+      "lat": null,
+      "lng": null
     },
     {
       "id": "nisi-sam-karavan-oporavka",
@@ -806,18 +650,6 @@
       "lng": 19.8430384
     },
     {
-      "id": "otdg-party-vol-3",
-      "title": "OTDG PARTY – VOL. 3!",
-      "category": "Noćni provod",
-      "date": "2026-12-05",
-      "time": "20:00",
-      "location": "Novi Sad",
-      "url": "https://www.mojnovisad.com/navigator/otdg-party-vol-3/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/001-1-300x225.jpg",
-      "lat": 45.26553,
-      "lng": 19.8293059
-    },
-    {
       "id": "fenecki-biseri",
       "title": "Fenečki biseri",
       "category": "Koncert",
@@ -852,6 +684,18 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/vizelj_0512_820-300x114.jpg",
       "lat": 45.2426175,
       "lng": 19.8820073
+    },
+    {
+      "id": "otdg-party-vol-3",
+      "title": "OTDG PARTY – VOL. 3!",
+      "category": "Noćni provod",
+      "date": "2026-12-05",
+      "time": "20:00",
+      "location": "Novi Sad",
+      "url": "https://www.mojnovisad.com/navigator/otdg-party-vol-3/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/001-1-300x225.jpg",
+      "lat": 45.26553,
+      "lng": 19.8293059
     },
     {
       "id": "serbian-black-metal-assault-iv",
@@ -960,6 +804,162 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/duzna-820-300x114.jpg",
       "lat": null,
       "lng": null
+    },
+    {
+      "id": "stand-up-gorana-vincica-komedija-je-ozbiljna-stvar-3",
+      "title": "Stand-up Gorana Vinčića “Komedija je ozbiljna stvar”",
+      "category": "Predstava",
+      "date": "2026-12-07",
+      "time": "20:00",
+      "location": "Naftna industrija Srbije",
+      "url": "https://www.mojnovisad.com/navigator/stand-up-gorana-vincica-komedija-je-ozbiljna-stvar-3/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/vinca-07.12-820-300x114.jpg",
+      "lat": 45.2419788,
+      "lng": 19.8412391
+    },
+    {
+      "id": "pogledajte-svet-drugim-ocima-22-slobodna-zona",
+      "title": "Pogledajte svet drugim očima: 22. Slobodna zona",
+      "category": "Festival",
+      "date": "2026-12-07",
+      "time": "20:00",
+      "location": "Novi Sad",
+      "url": "https://www.mojnovisad.com/navigator/pogledajte-svet-drugim-ocima-22-slobodna-zona/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/Slobodna-zona-2026-vizual_horizontalni-300x150.jpg",
+      "lat": 45.26553,
+      "lng": 19.8293059
+    },
+    {
+      "id": "bila-jednom-jedna-zemlja-4",
+      "title": "Bila jednom jedna zemlja",
+      "category": "Predstava",
+      "date": "2026-12-07",
+      "time": "21:00",
+      "location": "Srpsko narodno pozorište",
+      "url": "https://www.mojnovisad.com/navigator/bila-jednom-jedna-zemlja-4/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/04/bila-jednom-jedna-zemlja-snp-300x200.jpg",
+      "lat": 45.2553613,
+      "lng": 19.8430384
+    },
+    {
+      "id": "zivot-je-san",
+      "title": "Život je san",
+      "category": "Predstava",
+      "date": "2026-12-08",
+      "time": "19:00",
+      "location": "Novosadsko pozorište",
+      "url": "https://www.mojnovisad.com/navigator/zivot-je-san/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/zivot-je-san-novosadsko-300x200.jpg",
+      "lat": 45.2577191,
+      "lng": 19.8415872
+    },
+    {
+      "id": "promocija-romana-sporedna-strana-sveta-pavla-lekovica",
+      "title": "Promocija romana “Sporedna strana sveta” Pavla Lekovića",
+      "category": "Knjiga",
+      "date": "2026-12-08",
+      "time": "19:00",
+      "location": "SKCNS nova zgrada",
+      "url": "https://www.mojnovisad.com/navigator/promocija-romana-sporedna-strana-sveta-pavla-lekovica/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/Визуал-Павле-Лековић-1-240x300.jpg",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "nije-smesno-zarko-2",
+      "title": "Nije smešno, Žarko!",
+      "category": "Predstava",
+      "date": "2026-12-08",
+      "time": "20:00",
+      "location": "Radnički dom \"Svetozar marković\"",
+      "url": "https://www.mojnovisad.com/navigator/nije-smesno-zarko-2/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/zarko-820-1-300x114.jpg",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "novi-sad-vs-beograd-5",
+      "title": "Novi Sad vs. Beograd",
+      "category": "Predstava",
+      "date": "2026-12-08",
+      "time": "21:00",
+      "location": "Srpsko narodno pozorište",
+      "url": "https://www.mojnovisad.com/navigator/novi-sad-vs-beograd-5/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/05/novi-sad-vs-beograd-300x200.jpg",
+      "lat": 45.2553613,
+      "lng": 19.8430384
+    },
+    {
+      "id": "crnogorac-u-krevetu-2",
+      "title": "Crnogorac u krevetu",
+      "category": "Predstava",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "location": "Naftna industrija Srbije",
+      "url": "https://www.mojnovisad.com/navigator/crnogorac-u-krevetu-2/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/10/crnogorac_0912_820-300x114.jpg",
+      "lat": 45.2419788,
+      "lng": 19.8412391
+    },
+    {
+      "id": "neodustajanje-8",
+      "title": "Neodustajanje",
+      "category": "Predstava",
+      "date": "2026-12-09",
+      "time": "20:30",
+      "location": "Srpsko narodno pozorište",
+      "url": "https://www.mojnovisad.com/navigator/neodustajanje-8/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/09/neodustajanje-snp-300x200.jpg",
+      "lat": 45.2553613,
+      "lng": 19.8430384
+    },
+    {
+      "id": "goblini",
+      "title": "Goblini",
+      "category": "Koncert",
+      "date": "2026-12-09",
+      "time": "21:00",
+      "location": "Gerila Bar",
+      "url": "https://www.mojnovisad.com/navigator/goblini/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/10/7-279x300.jpg",
+      "lat": 45.2570291,
+      "lng": 19.843874
+    },
+    {
+      "id": "predstava-za-decu-devojcica-koja-se-nije-plasila-cudovista-2",
+      "title": "Predstava za decu “Devojčica koja se nije plašila čudovišta”",
+      "category": "Predstava",
+      "date": "2026-12-10",
+      "time": "18:00",
+      "location": "Radnički dom \"Svetozar marković\"",
+      "url": "https://www.mojnovisad.com/navigator/predstava-za-decu-devojcica-koja-se-nije-plasila-cudovista-2/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/devojcica-koja-se-nije-plasila-820-1-300x114.jpg",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "ko-je-rekao-mjau-3",
+      "title": "Ko je rekao mjau",
+      "category": "Predstava",
+      "date": "2026-12-10",
+      "time": "18:00",
+      "location": "Pozorište mladih",
+      "url": "https://www.mojnovisad.com/navigator/ko-je-rekao-mjau-3/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/06/ko-je-rekao-mjau-pozml-300x200.jpg",
+      "lat": 45.2552685,
+      "lng": 19.8488543
+    },
+    {
+      "id": "3sestre-2",
+      "title": "3Sestre",
+      "category": "Predstava",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "location": "Novosadsko pozorište",
+      "url": "https://www.mojnovisad.com/navigator/3sestre-2/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/04/3-sestre-nspz-300x200.jpg",
+      "lat": 45.2577191,
+      "lng": 19.8415872
     }
   ]
 }
