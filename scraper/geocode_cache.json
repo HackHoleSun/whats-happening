@@ -414,5 +414,9 @@
   "kunst-zeleznicka-4-novi-sad": {
     "lat": null,
     "lng": null
+  },
+  "detelinarska-pijaca": {
+    "lat": 45.2615299,
+    "lng": 19.817396
   }
 }
