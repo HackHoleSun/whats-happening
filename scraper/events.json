@@ -1,161 +1,29 @@
 {
-  "scraped_at": "2026-12-16T16:52:53Z",
+  "scraped_at": "2026-12-17T12:39:26Z",
   "events": [
     {
-      "id": "arena-cineplex-repertoar-za-sredu-31",
-      "title": "Arena Cineplex – repertoar za sredu",
+      "id": "cineplexx-novi-sad-repertoar-za-cetvrtak-31",
+      "title": "Cineplexx Novi Sad – repertoar za četvrtak",
       "category": "Film",
-      "date": "2026-12-16",
-      "time": "15:00",
-      "location": "Arena Cineplex",
-      "url": "https://www.mojnovisad.com/navigator/arena-cineplex-repertoar-za-sredu-31/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/07/arena-cineplex-300x200.jpg",
-      "lat": 45.2539853,
-      "lng": 19.8454491
-    },
-    {
-      "id": "cineplexx-novi-sad-repertoar-za-sredu-34",
-      "title": "Cineplexx Novi Sad – repertoar za sredu",
-      "category": "Film",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "time": "15:00",
       "location": "Cineplexx Promenada",
-      "url": "https://www.mojnovisad.com/navigator/cineplexx-novi-sad-repertoar-za-sredu-34/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/Osvetnici-uspon-doktora-Duma-1080-x-1920-1-169x300.jpg",
+      "url": "https://www.mojnovisad.com/navigator/cineplexx-novi-sad-repertoar-za-cetvrtak-31/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/1080X1920_DUNE_3_CXX_SRB-1-169x300.jpg",
       "lat": 45.245598,
       "lng": 19.842786
     },
     {
-      "id": "humanitarni-bazar-za-baric-u-kunst-u",
-      "title": "Humanitarni bazar za Barič u KUNST-u",
-      "category": "Sajam",
-      "date": "2026-12-16",
-      "time": "16:00",
-      "location": "Novi Sad",
-      "url": "https://www.mojnovisad.com/navigator/humanitarni-bazar-za-baric-u-kunst-u/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/kunst-239x300.jpg",
-      "lat": 45.26553,
-      "lng": 19.8293059
-    },
-    {
-      "id": "matica-u-susret-publici",
-      "title": "Matica u susret publici",
-      "category": "Knjiga",
-      "date": "2026-12-16",
-      "time": "18:00",
-      "location": "Svilara - kulturna stanica",
-      "url": "https://www.mojnovisad.com/navigator/matica-u-susret-publici/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/V.Velickovic-02Dec-6-300x225.jpg",
-      "lat": 45.2625631,
-      "lng": 19.8496524
-    },
-    {
-      "id": "nadayana-koncert-handpan-thai-gong",
-      "title": "Nadayana koncert Handpan & Thai Gong",
-      "category": "Koncert",
-      "date": "2026-12-16",
-      "time": "19:00",
-      "location": "Trg slobode",
-      "url": "https://www.mojnovisad.com/navigator/nadayana-koncert-handpan-thai-gong/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/nadayana-820-300x114.jpg",
-      "lat": 45.2552731,
-      "lng": 19.8448453
-    },
-    {
-      "id": "novogodisnji-koncert-muzickih-ansambala-rtv",
-      "title": "Novogodišnji koncert muzičkih ansambala RTV",
-      "category": "Koncert",
-      "date": "2026-12-16",
-      "time": "19:00",
-      "location": "Srpsko narodno pozorište",
-      "url": "https://www.mojnovisad.com/navigator/novogodisnji-koncert-muzickih-ansambala-rtv/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/1795701562plakat-200x300.jpg",
-      "lat": 45.2553613,
-      "lng": 19.8430384
-    },
-    {
-      "id": "promocija-romana-nemojte-daleko-nede-bjelanovic",
-      "title": "Promocija romana “Nemojte daleko” Nede Bjelanović",
-      "category": "Knjiga",
-      "date": "2026-12-16",
-      "time": "19:00",
-      "location": "Digitalni omladinski centar",
-      "url": "https://www.mojnovisad.com/navigator/promocija-romana-nemojte-daleko-nede-bjelanovic/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/1791967280-2-194x300.webp",
-      "lat": 45.2556408,
-      "lng": 19.8531514
-    },
-    {
-      "id": "boing-boing",
-      "title": "Boing-Boing",
-      "category": "Predstava",
-      "date": "2026-12-16",
-      "time": "20:00",
-      "location": "Naftna industrija Srbije",
-      "url": "https://www.mojnovisad.com/navigator/boing-boing/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/10/boing-16.dec-820-300x114.jpg",
-      "lat": 45.2419788,
-      "lng": 19.8412391
-    },
-    {
-      "id": "dzenan-loncarevic-noc-pod-zvezdama-na-petrovaradinskoj-tvrdavi",
-      "title": "Dženan Lončarević – Noć pod zvezdama na Petrovaradinskoj tvrđavi",
-      "category": "Koncert",
-      "date": "2026-12-16",
-      "time": "20:00",
-      "location": "Petrovaradinska tvrđava",
-      "url": "https://www.mojnovisad.com/navigator/dzenan-loncarevic-noc-pod-zvezdama-na-petrovaradinskoj-tvrdavi/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/dzenan_1612_820-300x114.jpg",
-      "lat": 45.2521551,
-      "lng": 19.8638279
-    },
-    {
-      "id": "u-susret-sudbini-koncert-simfonijskog-orkestra-akademije-umetnosti",
-      "title": "“U SUSRET SUDBINI”: Koncert Simfonijskog orkestra Akademije umetnosti",
-      "category": "Koncert",
-      "date": "2026-12-16",
-      "time": "20:00",
-      "location": "Sinagoga",
-      "url": "https://www.mojnovisad.com/navigator/u-susret-sudbini-koncert-simfonijskog-orkestra-akademije-umetnosti/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/insta3-300x240.png",
-      "lat": 45.2530606,
-      "lng": 19.840798
-    },
-    {
-      "id": "temerinski-festival-komedije",
-      "title": "Temerinski festival komedije",
-      "category": "Festival",
-      "date": "2026-12-16",
-      "time": "20:00",
-      "location": "Temerin",
-      "url": "https://www.mojnovisad.com/navigator/temerinski-festival-komedije/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/1920x1005-5-300x157.jpg",
-      "lat": null,
-      "lng": null
-    },
-    {
-      "id": "nezaboravak-potocnica-zmijske-oci-5",
-      "title": "Nezaboravak, potočnica, zmijske oči",
-      "category": "Predstava",
-      "date": "2026-12-16",
-      "time": "20:30",
-      "location": "Srpsko narodno pozorište",
-      "url": "https://www.mojnovisad.com/navigator/nezaboravak-potocnica-zmijske-oci-5/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/04/nezaboravak-potocnica-i-zmijske-oci-2-snp-300x200.jpg",
-      "lat": 45.2553613,
-      "lng": 19.8430384
-    },
-    {
-      "id": "cvor-plesna-predstava-2",
-      "title": "ČVOR plesna predstava",
-      "category": "Predstava",
-      "date": "2026-12-16",
-      "time": "20:30",
-      "location": "SKCNS nova zgrada",
-      "url": "https://www.mojnovisad.com/navigator/cvor-plesna-predstava-2/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/baner-fb-gigstix-big-CVOR-16ti-F-300x150.jpg",
-      "lat": null,
-      "lng": null
+      "id": "arena-cineplex-repertoar-za-cetvrtak-32",
+      "title": "Arena Cineplex – repertoar za četvrtak",
+      "category": "Film",
+      "date": "2026-12-17",
+      "time": "15:00",
+      "location": "Arena Cineplex",
+      "url": "https://www.mojnovisad.com/navigator/arena-cineplex-repertoar-za-cetvrtak-32/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/07/arena-cineplex-300x200.jpg",
+      "lat": 45.2539853,
+      "lng": 19.8454491
     },
     {
       "id": "obelezavanje-medunarodnog-dana-osoba-sa-invaliditetom-u-gms-pristupacan-muzej-razgovor-i-razmena-iskustva",
@@ -230,6 +98,30 @@
       "lng": 19.8302016
     },
     {
+      "id": "o-dordu-stratimirovicu",
+      "title": "“O Đorđu Stratimiroviću”",
+      "category": "Predavanje",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "location": "Matica srpska",
+      "url": "https://www.mojnovisad.com/navigator/o-dordu-stratimirovicu/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/IMG-fde81e41efdc3bfa05ec7bbc9cfe324d-V-218x300.jpg",
+      "lat": 45.2595333,
+      "lng": 19.8455843
+    },
+    {
+      "id": "predstavljanje-knjige-vrt-teslinih-izuma-i-sekspirovih-soneta-u-prometeju",
+      "title": "Predstavljanje knjige “Vrt Teslinih izuma i Šekspirovih soneta” u Prometeju",
+      "category": "Knjiga",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "location": "Galerija Prometej",
+      "url": "https://www.mojnovisad.com/navigator/predstavljanje-knjige-vrt-teslinih-izuma-i-sekspirovih-soneta-u-prometeju/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/1-7-300x165.jpg",
+      "lat": null,
+      "lng": null
+    },
+    {
       "id": "amira-medunjanin",
       "title": "Amira Medunjanin",
       "category": "Koncert",
@@ -264,6 +156,30 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/931883074_1798799155584707_5868530313959077272_n-810x424-1-300x157.jpg",
       "lat": 45.258309,
       "lng": 19.839698
+    },
+    {
+      "id": "cineplexx-novi-sad-repertoar-za-petak-34",
+      "title": "Cineplexx Novi Sad – repertoar za petak",
+      "category": "Film",
+      "date": "2026-12-18",
+      "time": "15:00",
+      "location": "Cineplexx Promenada",
+      "url": "https://www.mojnovisad.com/navigator/cineplexx-novi-sad-repertoar-za-petak-34/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/Osvetnici-uspon-doktora-Duma-1080-x-1920-1-1-169x300.jpg",
+      "lat": 45.245598,
+      "lng": 19.842786
+    },
+    {
+      "id": "arena-cineplex-repertoar-za-petak-35",
+      "title": "Arena Cineplex – repertoar za petak",
+      "category": "Film",
+      "date": "2026-12-18",
+      "time": "15:00",
+      "location": "Arena Cineplex",
+      "url": "https://www.mojnovisad.com/navigator/arena-cineplex-repertoar-za-petak-35/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/07/arena-cineplex-300x200.jpg",
+      "lat": 45.2539853,
+      "lng": 19.8454491
     },
     {
       "id": "99-novosadski-nocni-bazar",
@@ -324,6 +240,30 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/04/59041-jezeva-kucica-snp-300x200.jpg",
       "lat": 45.2553613,
       "lng": 19.8430384
+    },
+    {
+      "id": "izlozba-otkrivanje-hilandara-u-galeriji-prometej",
+      "title": "Izložba “Otkrivanje Hilandara” u galeriji Prometej",
+      "category": "Izložba",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "location": "Galerija Prometej",
+      "url": "https://www.mojnovisad.com/navigator/izlozba-otkrivanje-hilandara-u-galeriji-prometej/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/2-8-300x166.jpg",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "30-godisnja-izlozba-likovnog-kruga",
+      "title": "30. Godišnja izložba Likovnog kruga",
+      "category": "Izložba",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "location": "Petrovaradin",
+      "url": "https://www.mojnovisad.com/navigator/30-godisnja-izlozba-likovnog-kruga/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/Pozivnica_LK_2026-300x300.jpg",
+      "lat": 45.2426175,
+      "lng": 19.8820073
     },
     {
       "id": "veliki-rat-premijera",
@@ -410,6 +350,30 @@
       "lng": 19.8630972
     },
     {
+      "id": "arena-cineplex-repertoar-za-subotu-35",
+      "title": "Arena Cineplex – repertoar za subotu",
+      "category": "Film",
+      "date": "2026-12-19",
+      "time": "10:00",
+      "location": "Arena Cineplex",
+      "url": "https://www.mojnovisad.com/navigator/arena-cineplex-repertoar-za-subotu-35/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/07/arena-cineplex-300x200.jpg",
+      "lat": 45.2539853,
+      "lng": 19.8454491
+    },
+    {
+      "id": "cineplexx-novi-sad-repertoar-za-subotu-35",
+      "title": "Cineplexx Novi Sad – repertoar za subotu",
+      "category": "Film",
+      "date": "2026-12-19",
+      "time": "11:50",
+      "location": "Cineplexx Promenada",
+      "url": "https://www.mojnovisad.com/navigator/cineplexx-novi-sad-repertoar-za-subotu-35/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/Minotaur-1080-x-1920-169x300.jpg",
+      "lat": 45.245598,
+      "lng": 19.842786
+    },
+    {
       "id": "the-zurka",
       "title": "THE ŽURKA",
       "category": "Noćni provod",
@@ -458,6 +422,18 @@
       "lng": 19.8454852
     },
     {
+      "id": "arena-cineplex-repertoar-za-nedelju-32",
+      "title": "Arena Cineplex – repertoar za nedelju",
+      "category": "Film",
+      "date": "2026-12-20",
+      "time": "10:00",
+      "location": "Arena Cineplex",
+      "url": "https://www.mojnovisad.com/navigator/arena-cineplex-repertoar-za-nedelju-32/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/07/arena-cineplex-300x200.jpg",
+      "lat": 45.2539853,
+      "lng": 19.8454491
+    },
+    {
       "id": "baletska-radionica-za-decu",
       "title": "Baletska radionica za decu",
       "category": "Radionica",
@@ -468,6 +444,18 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/Balet_kroz_bajke-240x300.png",
       "lat": 45.26553,
       "lng": 19.8293059
+    },
+    {
+      "id": "cineplexx-novi-sad-repertoar-za-nedelju-34",
+      "title": "Cineplexx Novi Sad – repertoar za nedelju",
+      "category": "Film",
+      "date": "2026-12-20",
+      "time": "11:50",
+      "location": "Cineplexx Promenada",
+      "url": "https://www.mojnovisad.com/navigator/cineplexx-novi-sad-repertoar-za-nedelju-34/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/Veliki-zli-lisac-IG-poster-240x300.jpg",
+      "lat": 45.245598,
+      "lng": 19.842786
     },
     {
       "id": "duhovna-skola-skola-zivota-6",
@@ -518,6 +506,42 @@
       "lng": 19.843874
     },
     {
+      "id": "koracima-kroz-vreme",
+      "title": "Koracima kroz vreme",
+      "category": "Koncert",
+      "date": "2026-12-20",
+      "time": "20:00",
+      "location": "Pozorište mladih",
+      "url": "https://www.mojnovisad.com/navigator/koracima-kroz-vreme/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/22215815-77CC-4A91-A14B-5575EA236E3F-1-200x300.jpg",
+      "lat": 45.2552685,
+      "lng": 19.8488543
+    },
+    {
+      "id": "cineplexx-novi-sad-repertoar-za-ponedeljak-38",
+      "title": "Cineplexx Novi Sad – repertoar za ponedeljak",
+      "category": "Film",
+      "date": "2026-12-21",
+      "time": "15:00",
+      "location": "Cineplexx Promenada",
+      "url": "https://www.mojnovisad.com/navigator/cineplexx-novi-sad-repertoar-za-ponedeljak-38/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/Monster-Mia-9x16-2-169x300.jpg",
+      "lat": 45.245598,
+      "lng": 19.842786
+    },
+    {
+      "id": "arena-cineplex-repertoar-za-ponedeljak-37",
+      "title": "Arena Cineplex – repertoar za ponedeljak",
+      "category": "Film",
+      "date": "2026-12-21",
+      "time": "15:00",
+      "location": "Arena Cineplex",
+      "url": "https://www.mojnovisad.com/navigator/arena-cineplex-repertoar-za-ponedeljak-37/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/07/arena-cineplex-300x200.jpg",
+      "lat": 45.2539853,
+      "lng": 19.8454491
+    },
+    {
       "id": "narodni-poslanik",
       "title": "Narodni poslanik",
       "category": "Predstava",
@@ -528,6 +552,18 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/Narodni-Cirilica-385x535-1-216x300.jpg",
       "lat": 45.2553613,
       "lng": 19.8430384
+    },
+    {
+      "id": "zimska-izlozba-i-promocija-godisnjeg-kataloga",
+      "title": "Zimska izložba i promocija godišnjeg kataloga",
+      "category": "Izložba",
+      "date": "2026-12-21",
+      "time": "19:00",
+      "location": "Mali likovni salon KCNS",
+      "url": "https://www.mojnovisad.com/navigator/zimska-izlozba-i-promocija-godisnjeg-kataloga/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/Pozivnica-MLS_2026-300x300.jpg",
+      "lat": null,
+      "lng": null
     },
     {
       "id": "veliki-rat",
@@ -552,6 +588,30 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/1795607994Novogodisnja_avantrura_21._veka_plakat_previewA6-214x300.jpg",
       "lat": 45.2552685,
       "lng": 19.8488543
+    },
+    {
+      "id": "cineplexx-novi-sad-repertoar-za-utorak-36",
+      "title": "Cineplexx Novi Sad – repertoar za utorak",
+      "category": "Film",
+      "date": "2026-12-22",
+      "time": "15:00",
+      "location": "Cineplexx Promenada",
+      "url": "https://www.mojnovisad.com/navigator/cineplexx-novi-sad-repertoar-za-utorak-36/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/1080x1920_ASTERIX_NUBIA_FINAL_NOVO_SRB-1-169x300.jpg",
+      "lat": 45.245598,
+      "lng": 19.842786
+    },
+    {
+      "id": "arena-cineplex-repertoar-za-utorak-32",
+      "title": "Arena Cineplex – repertoar za utorak",
+      "category": "Film",
+      "date": "2026-12-22",
+      "time": "15:00",
+      "location": "Arena Cineplex",
+      "url": "https://www.mojnovisad.com/navigator/arena-cineplex-repertoar-za-utorak-32/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/07/arena-cineplex-300x200.jpg",
+      "lat": 45.2539853,
+      "lng": 19.8454491
     },
     {
       "id": "paketicem-do-decijeg-osmeha",
@@ -612,6 +672,30 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/09/totovi2-snp-300x200.jpg",
       "lat": 45.2553613,
       "lng": 19.8430384
+    },
+    {
+      "id": "cineplexx-novi-sad-repertoar-za-sredu-35",
+      "title": "Cineplexx Novi Sad – repertoar za sredu",
+      "category": "Film",
+      "date": "2026-12-23",
+      "time": "15:00",
+      "location": "Cineplexx Promenada",
+      "url": "https://www.mojnovisad.com/navigator/cineplexx-novi-sad-repertoar-za-sredu-35/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/Osvetnici-uspon-doktora-Duma-1080-x-1920-1-1-169x300.jpg",
+      "lat": 45.245598,
+      "lng": 19.842786
+    },
+    {
+      "id": "arena-cineplex-repertoar-za-sredu-32",
+      "title": "Arena Cineplex – repertoar za sredu",
+      "category": "Film",
+      "date": "2026-12-23",
+      "time": "15:00",
+      "location": "Arena Cineplex",
+      "url": "https://www.mojnovisad.com/navigator/arena-cineplex-repertoar-za-sredu-32/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/07/arena-cineplex-300x200.jpg",
+      "lat": 45.2539853,
+      "lng": 19.8454491
     },
     {
       "id": "veliki-zborovski-bazar-druzenje-uz-humanitarnu-akciju",
@@ -876,90 +960,6 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/10/542390414_122137429310858755_294641349357752431_n-300x169.jpg",
       "lat": 45.26553,
       "lng": 19.8293059
-    },
-    {
-      "id": "velika-potraga-za-deda-mrazom",
-      "title": "Velika potraga za Deda Mrazom",
-      "category": "Radionica",
-      "date": "2026-12-26",
-      "time": "11:00",
-      "location": "Štrand",
-      "url": "https://www.mojnovisad.com/navigator/velika-potraga-za-deda-mrazom/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/3-1-238x300.jpg",
-      "lat": 45.2363112,
-      "lng": 19.8465411
-    },
-    {
-      "id": "winter-trail-race",
-      "title": "Winter Trail Race",
-      "category": "Sport",
-      "date": "2026-12-26",
-      "time": "11:00",
-      "location": "Fruška gora",
-      "url": "https://www.mojnovisad.com/navigator/winter-trail-race/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/5-1-230x300.jpg",
-      "lat": 45.1720057,
-      "lng": 19.8282553
-    },
-    {
-      "id": "jingle-play",
-      "title": "Jingle & Play",
-      "category": "Radionica",
-      "date": "2026-12-26",
-      "time": "11:00",
-      "location": "Novi Sad",
-      "url": "https://www.mojnovisad.com/navigator/jingle-play/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/IMG_0256-240x300.png",
-      "lat": 45.26553,
-      "lng": 19.8293059
-    },
-    {
-      "id": "100-novosadski-nocni-bazar",
-      "title": "100. Novosadski noćni bazar",
-      "category": "Šoping vodič",
-      "date": "2026-12-26",
-      "time": "17:00",
-      "location": "Riblja pijaca",
-      "url": "https://www.mojnovisad.com/navigator/100-novosadski-nocni-bazar/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/2-2-258x300.jpg",
-      "lat": 45.2574643,
-      "lng": 19.8510831
-    },
-    {
-      "id": "veni-veni-emmanuel",
-      "title": "Veni, Veni Emmanuel",
-      "category": "Koncert",
-      "date": "2026-12-26",
-      "time": "18:00",
-      "location": "Sinagoga",
-      "url": "https://www.mojnovisad.com/navigator/veni-veni-emmanuel/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/veni_veni_820-300x114.jpg",
-      "lat": 45.2530606,
-      "lng": 19.840798
-    },
-    {
-      "id": "fenseraj-ukusa-2",
-      "title": "Fenseraj ukusa",
-      "category": "Festival",
-      "date": "2026-12-26",
-      "time": "18:00",
-      "location": "Detelinarska pijaca",
-      "url": "https://www.mojnovisad.com/navigator/fenseraj-ukusa-2/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/8-2-241x300.jpg",
-      "lat": 45.2615299,
-      "lng": 19.817396
-    },
-    {
-      "id": "bilo-jednom-u-novom-sadu-4",
-      "title": "Bilo jednom u Novom Sadu",
-      "category": "Predstava",
-      "date": "2026-12-26",
-      "time": "19:00",
-      "location": "Novosadsko pozorište",
-      "url": "https://www.mojnovisad.com/navigator/bilo-jednom-u-novom-sadu-4/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/04/bilo-jednom-u-ns-300x200.jpg",
-      "lat": 45.2577191,
-      "lng": 19.8415872
     }
   ]
 }
