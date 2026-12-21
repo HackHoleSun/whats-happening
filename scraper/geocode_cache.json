@@ -426,5 +426,13 @@
   "market-trg-feher-ferenca-7-novi-sad": {
     "lat": null,
     "lng": null
+  },
+  "gradska-pivnica": {
+    "lat": 45.2580692,
+    "lng": 19.8063459
+  },
+  "graffiti": {
+    "lat": null,
+    "lng": null
   }
 }
