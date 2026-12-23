@@ -1,186 +1,6 @@
 {
-  "scraped_at": "2026-12-22T13:42:31Z",
+  "scraped_at": "2026-12-23T13:22:21Z",
   "events": [
-    {
-      "id": "novogodisnja-avantura-21-veka-2",
-      "title": "Novogodišnja avantura 21. veka",
-      "category": "Predstava",
-      "date": "2026-12-22",
-      "time": "11:00",
-      "location": "Pozorište mladih",
-      "url": "https://www.mojnovisad.com/navigator/novogodisnja-avantura-21-veka-2/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/1795607994Novogodisnja_avantrura_21._veka_plakat_previewA6-214x300.jpg",
-      "lat": 45.2552685,
-      "lng": 19.8488543
-    },
-    {
-      "id": "cineplexx-novi-sad-repertoar-za-utorak-36",
-      "title": "Cineplexx Novi Sad – repertoar za utorak",
-      "category": "Film",
-      "date": "2026-12-22",
-      "time": "15:00",
-      "location": "Cineplexx Promenada",
-      "url": "https://www.mojnovisad.com/navigator/cineplexx-novi-sad-repertoar-za-utorak-36/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/1080x1920_ASTERIX_NUBIA_FINAL_NOVO_SRB-1-169x300.jpg",
-      "lat": 45.245598,
-      "lng": 19.842786
-    },
-    {
-      "id": "arena-cineplex-repertoar-za-utorak-32",
-      "title": "Arena Cineplex – repertoar za utorak",
-      "category": "Film",
-      "date": "2026-12-22",
-      "time": "15:00",
-      "location": "Arena Cineplex",
-      "url": "https://www.mojnovisad.com/navigator/arena-cineplex-repertoar-za-utorak-32/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/07/arena-cineplex-300x200.jpg",
-      "lat": 45.2539853,
-      "lng": 19.8454491
-    },
-    {
-      "id": "paketicem-do-decijeg-osmeha",
-      "title": "Paketiċem do dečijeg osmeha",
-      "category": "Festival",
-      "date": "2026-12-22",
-      "time": "17:00",
-      "location": "Novi Sad",
-      "url": "https://www.mojnovisad.com/navigator/paketicem-do-decijeg-osmeha/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/inbound3832990594257517345-240x300.png",
-      "lat": 45.26553,
-      "lng": 19.8293059
-    },
-    {
-      "id": "renesansna-matematika",
-      "title": "Renesansna matematika",
-      "category": "Radionica",
-      "date": "2026-12-22",
-      "time": "17:00",
-      "location": "Novi Sad",
-      "url": "https://www.mojnovisad.com/navigator/renesansna-matematika/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/IMG_0250-240x300.png",
-      "lat": 45.26553,
-      "lng": 19.8293059
-    },
-    {
-      "id": "novogodisnji-koncert-arte-dance-a-zivot-i-snovi",
-      "title": "Novogodišnji koncert Arte dance-a “Život i snovi”",
-      "category": "Film",
-      "date": "2026-12-22",
-      "time": "17:30",
-      "location": "SKCNS nova zgrada",
-      "url": "https://www.mojnovisad.com/navigator/novogodisnji-koncert-arte-dance-a-zivot-i-snovi/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/arte-dance-820-300x114.jpg",
-      "lat": null,
-      "lng": null
-    },
-    {
-      "id": "novogodisnja-avantura-21-veka-3",
-      "title": "Novogodišnja avantura 21. veka",
-      "category": "Predstava",
-      "date": "2026-12-22",
-      "time": "18:00",
-      "location": "Pozorište mladih",
-      "url": "https://www.mojnovisad.com/navigator/novogodisnja-avantura-21-veka-3/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/1795607994Novogodisnja_avantrura_21._veka_plakat_previewA6-214x300.jpg",
-      "lat": 45.2552685,
-      "lng": 19.8488543
-    },
-    {
-      "id": "novogodisnja-prodajna-izlozba-udruzenja-zena-kreativni-studio-u-futogu",
-      "title": "Novogodišnja prodajna izložba Udruženja žena “Kreativni studio” u Futogu",
-      "category": "Izložba",
-      "date": "2026-12-22",
-      "time": "18:00",
-      "location": "KC \"Mladost\"",
-      "url": "https://www.mojnovisad.com/navigator/novogodisnja-prodajna-izlozba-udruzenja-zena-kreativni-studio-u-futogu/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/fb-head-300x132.jpg",
-      "lat": null,
-      "lng": null
-    },
-    {
-      "id": "tradicionalni-novogodisnji-koncert",
-      "title": "Tradicionalni Novogodišnji koncert",
-      "category": "Koncert",
-      "date": "2026-12-22",
-      "time": "18:00",
-      "location": "Gradska koncertna dvorana",
-      "url": "https://www.mojnovisad.com/navigator/tradicionalni-novogodisnji-koncert/",
-      "image_url": "https://placehold.co/1200x600?text=No+Image&font=roboto",
-      "lat": null,
-      "lng": null
-    },
-    {
-      "id": "otvaranje-izlozbe-pomeraj-u-kodu",
-      "title": "Otvaranje izložbe projekta “Pomeraj u kôdu”",
-      "category": "Izložba",
-      "date": "2026-12-22",
-      "time": "19:00",
-      "location": "Savez udruženja likovnih umetnika Vojvodine",
-      "url": "https://www.mojnovisad.com/navigator/otvaranje-izlozbe-pomeraj-u-kodu/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/najava-300x169.jpg",
-      "lat": null,
-      "lng": null
-    },
-    {
-      "id": "staroslovenska-mitologija-na-velikom-platnu-premijera-filma-silvan-vukobrat",
-      "title": "Staroslovenska mitologija na velikom platnu – premijera filma “Silvan Vukobrat”",
-      "category": "Film",
-      "date": "2026-12-22",
-      "time": "19:00",
-      "location": "Kulturni centar Novog Sada",
-      "url": "https://www.mojnovisad.com/navigator/staroslovenska-mitologija-na-velikom-platnu-premijera-filma-silvan-vukobrat/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/najava-5-225x300.jpg",
-      "lat": 45.2564185,
-      "lng": 19.8450848
-    },
-    {
-      "id": "pretpraznicni-programi-u-galerije-prometej",
-      "title": "Pretpraznični programi u Galeriji Prometej",
-      "category": "Predavanje",
-      "date": "2026-12-22",
-      "time": "19:00",
-      "location": "Galerija Prometej",
-      "url": "https://www.mojnovisad.com/navigator/pretpraznicni-programi-u-galerije-prometej/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/unnamed-1-1-300x169.jpg",
-      "lat": null,
-      "lng": null
-    },
-    {
-      "id": "aj-karmela-3",
-      "title": "Aj Karmela",
-      "category": "Predstava",
-      "date": "2026-12-22",
-      "time": "20:00",
-      "location": "Akademija umetnosti Novi Sad",
-      "url": "https://www.mojnovisad.com/navigator/aj-karmela-3/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/aj_karmela_2212_820-300x114.jpg",
-      "lat": 45.2586774,
-      "lng": 19.8437659
-    },
-    {
-      "id": "vlatko-stefanovski-i-prijatelji-acoustic-night",
-      "title": "Vlatko Stefanovski i prijatelji – Acoustic Night",
-      "category": "Koncert",
-      "date": "2026-12-22",
-      "time": "20:00",
-      "location": "Sinagoga",
-      "url": "https://www.mojnovisad.com/navigator/vlatko-stefanovski-i-prijatelji-acoustic-night/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/web-2026-4-FINA-FINALA-300x122.jpg",
-      "lat": 45.2530606,
-      "lng": 19.840798
-    },
-    {
-      "id": "totovi-8",
-      "title": "Totovi",
-      "category": "Predstava",
-      "date": "2026-12-22",
-      "time": "20:30",
-      "location": "Srpsko narodno pozorište",
-      "url": "https://www.mojnovisad.com/navigator/totovi-8/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/09/totovi2-snp-300x200.jpg",
-      "lat": 45.2553613,
-      "lng": 19.8430384
-    },
     {
       "id": "novosadske-decije-zimzarije-2026-u-szpb",
       "title": "Novosadske dečije Zimzarije 2026. u SZPB",
@@ -264,6 +84,18 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/Unesco-2026-Krug-Facebook-event-300x157.png",
       "lat": null,
       "lng": null
+    },
+    {
+      "id": "predstavljanje-prve-srpske-monografije-o-delu-aleksandra-tisme-seizmograf-ljudskog-kvara-jelene-angelovski",
+      "title": "Predstavljanje prve srpske monografije o delu Aleksandra Tišme “Seizmograf ljudskog kvara” Jelene Angelovski",
+      "category": "Knjiga",
+      "date": "2026-12-23",
+      "time": "19:00",
+      "location": "Bulevar Books",
+      "url": "https://www.mojnovisad.com/navigator/predstavljanje-prve-srpske-monografije-o-delu-aleksandra-tisme-seizmograf-ljudskog-kvara-jelene-angelovski/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/9-2-300x262.jpg",
+      "lat": 45.25322,
+      "lng": 19.8454445
     },
     {
       "id": "posle-milijon-godina-8",
@@ -458,6 +290,18 @@
       "lng": 19.8820073
     },
     {
+      "id": "2000s-balkan-edition",
+      "title": "2000s – BALKAN EDITION",
+      "category": "Noćni provod",
+      "date": "2026-12-24",
+      "time": "21:00",
+      "location": "Gerila Bar",
+      "url": "https://www.mojnovisad.com/navigator/2000s-balkan-edition/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/4-6-253x300.jpg",
+      "lat": 45.2570291,
+      "lng": 19.843874
+    },
+    {
       "id": "festival-kratkometraznog-ruskog-igranog-filma-karotki-2",
       "title": "Festival kratkometražnog ruskog igranog filma “Karotki”",
       "category": "Festival",
@@ -530,6 +374,18 @@
       "lng": 19.8820073
     },
     {
+      "id": "nikola-pap-3",
+      "title": "Nikola Pap",
+      "category": "Noćni provod",
+      "date": "2026-12-25",
+      "time": "20:00",
+      "location": "LABar",
+      "url": "https://www.mojnovisad.com/navigator/nikola-pap-3/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/7-4-261x300.jpg",
+      "lat": null,
+      "lng": null
+    },
+    {
       "id": "veliki-prezir",
       "title": "Veliki Prezir",
       "category": "Koncert",
@@ -564,6 +420,30 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/ZA-CK-2026-300x212.jpg",
       "lat": 45.258309,
       "lng": 19.839698
+    },
+    {
+      "id": "tekila-gerila",
+      "title": "TEKILA GERILA",
+      "category": "Noćni provod",
+      "date": "2026-12-25",
+      "time": "21:00",
+      "location": "Gerila Bar",
+      "url": "https://www.mojnovisad.com/navigator/tekila-gerila/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/5-6-262x300.jpg",
+      "lat": 45.2570291,
+      "lng": 19.843874
+    },
+    {
+      "id": "milanko-trufuncevic",
+      "title": "Milanko Trufunčević",
+      "category": "Noćni provod",
+      "date": "2026-12-25",
+      "time": "21:00",
+      "location": "PUBeraj",
+      "url": "https://www.mojnovisad.com/navigator/milanko-trufuncevic/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/11-5-240x300.jpg",
+      "lat": 45.2566933,
+      "lng": 19.8456416
     },
     {
       "id": "susret-s-prijateljima-i-foto-setnja-2",
@@ -770,6 +650,18 @@
       "lng": 19.839698
     },
     {
+      "id": "lipovan-x-011bpm",
+      "title": "LIPOVAN x 011BPM",
+      "category": "Noćni provod",
+      "date": "2026-12-26",
+      "time": "20:00",
+      "location": "LABar",
+      "url": "https://www.mojnovisad.com/navigator/lipovan-x-011bpm/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/6-4-282x300.jpg",
+      "lat": null,
+      "lng": null
+    },
+    {
       "id": "veliki-prezir-2",
       "title": "Veliki Prezir",
       "category": "Koncert",
@@ -780,6 +672,18 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/6-3-268x300.jpg",
       "lat": 45.25322,
       "lng": 19.8454445
+    },
+    {
+      "id": "z-kao-zeljko",
+      "title": "Ž kao Željko",
+      "category": "Noćni provod",
+      "date": "2026-12-26",
+      "time": "21:00",
+      "location": "PUBeraj",
+      "url": "https://www.mojnovisad.com/navigator/z-kao-zeljko/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/12-216x300.jpg",
+      "lat": 45.2566933,
+      "lng": 19.8456416
     },
     {
       "id": "prti-bee-gee",
@@ -960,6 +864,102 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/grujic-820-300x114.jpg",
       "lat": 45.2521551,
       "lng": 19.8638279
+    },
+    {
+      "id": "novogodisnji-humanitarni-koncert-soha-za-baric",
+      "title": "Novogodišnji humanitarni koncert – SOHA ZA BARIČ",
+      "category": "Koncert",
+      "date": "2026-12-27",
+      "time": "20:00",
+      "location": "Novi Sad",
+      "url": "https://www.mojnovisad.com/navigator/novogodisnji-humanitarni-koncert-soha-za-baric/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/soha-za-baric-820-300x114.jpg",
+      "lat": 45.26553,
+      "lng": 19.8293059
+    },
+    {
+      "id": "promocija-knjige-djela-velikana-hrvatske-umjetnosti-20-stoljeca-u-novom-sadu",
+      "title": "Promocija knjige “Djela velikana hrvatske umjetnosti 20. stoljeća u Novom Sadu”",
+      "category": "Knjiga",
+      "date": "2026-12-28",
+      "time": "12:00",
+      "location": "Petrovaradin",
+      "url": "https://www.mojnovisad.com/navigator/promocija-knjige-djela-velikana-hrvatske-umjetnosti-20-stoljeca-u-novom-sadu/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/unnamed-1-2.png",
+      "lat": 45.2426175,
+      "lng": 19.8820073
+    },
+    {
+      "id": "koncert-andrea-dieci-gitara",
+      "title": "Koncert Andrea Dieci, gitara",
+      "category": "Koncert",
+      "date": "2026-12-28",
+      "time": "19:00",
+      "location": "Eđšeg - kulturna stanica",
+      "url": "https://www.mojnovisad.com/navigator/koncert-andrea-dieci-gitara/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/Andrea-Dieci-Facebook-event-300x169.png",
+      "lat": 45.2480976,
+      "lng": 19.8302016
+    },
+    {
+      "id": "novogodisnji-gala-koncert-novogodisnja-muzicka-idila",
+      "title": "Novogodišnji gala koncert – Novogodišnja muzička idila",
+      "category": "Koncert",
+      "date": "2026-12-28",
+      "time": "20:00",
+      "location": "Srpsko narodno pozorište",
+      "url": "https://www.mojnovisad.com/navigator/novogodisnji-gala-koncert-novogodisnja-muzicka-idila/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/1793609139plakat-240x300.jpg",
+      "lat": 45.2553613,
+      "lng": 19.8430384
+    },
+    {
+      "id": "solidarna-kriticna-masa-za-baric",
+      "title": "Solidarna Kritična masa za Barič",
+      "category": "Sport",
+      "date": "2026-12-29",
+      "time": "05:00",
+      "location": "Novi Sad",
+      "url": "https://www.mojnovisad.com/navigator/solidarna-kriticna-masa-za-baric/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-18.16.13-300x169.jpeg",
+      "lat": 45.26553,
+      "lng": 19.8293059
+    },
+    {
+      "id": "spamelot-2",
+      "title": "Spamelot",
+      "category": "Predstava",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "location": "Novosadsko pozorište",
+      "url": "https://www.mojnovisad.com/navigator/spamelot-2/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/novosadsko-pozoriste-1-300x200.jpg",
+      "lat": 45.2577191,
+      "lng": 19.8415872
+    },
+    {
+      "id": "slepi-mis-2",
+      "title": "Slepi miš",
+      "category": "Predstava",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "location": "Srpsko narodno pozorište",
+      "url": "https://www.mojnovisad.com/navigator/slepi-mis-2/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/11/slepi-mis2-300x200.jpg",
+      "lat": 45.2553613,
+      "lng": 19.8430384
+    },
+    {
+      "id": "epidemija-usamljenosti",
+      "title": "Epidemija usamljenosti",
+      "category": "Radionica",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "location": "Zenit",
+      "url": "https://www.mojnovisad.com/navigator/epidemija-usamljenosti/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/Usamljenost-240x300.png",
+      "lat": 45.2569986,
+      "lng": 19.8426561
     }
   ]
 }
