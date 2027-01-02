@@ -1,42 +1,6 @@
 {
-  "scraped_at": "2027-01-01T14:43:31Z",
+  "scraped_at": "2027-01-02T13:15:59Z",
   "events": [
-    {
-      "id": "cineplexx-novi-sad-repertoar-za-petak-36",
-      "title": "Cineplexx Novi Sad – repertoar za petak",
-      "category": "Film",
-      "date": "2027-01-01",
-      "time": "15:00",
-      "location": "Cineplexx Promenada",
-      "url": "https://www.mojnovisad.com/navigator/cineplexx-novi-sad-repertoar-za-petak-36/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/1080X1920_DUNE_3_CXX_SRB-1-2-169x300.jpg",
-      "lat": 45.245598,
-      "lng": 19.842786
-    },
-    {
-      "id": "arena-cineplex-repertoar-za-petak-37",
-      "title": "Arena Cineplex – repertoar za petak",
-      "category": "Film",
-      "date": "2027-01-01",
-      "time": "15:00",
-      "location": "Arena Cineplex",
-      "url": "https://www.mojnovisad.com/navigator/arena-cineplex-repertoar-za-petak-37/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/07/arena-cineplex-300x200.jpg",
-      "lat": 45.2539853,
-      "lng": 19.8454491
-    },
-    {
-      "id": "repriza-nove-godine-uz-domace-hitove",
-      "title": "Repriza Nove godine uz domaće hitove",
-      "category": "Noćni provod",
-      "date": "2027-01-01",
-      "time": "21:00",
-      "location": "Gerila Bar",
-      "url": "https://www.mojnovisad.com/navigator/repriza-nove-godine-uz-domace-hitove/",
-      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/5-3-254x300.jpg",
-      "lat": 45.2570291,
-      "lng": 19.843874
-    },
     {
       "id": "arena-cineplex-repertoar-za-subotu-37",
       "title": "Arena Cineplex – repertoar za subotu",
@@ -60,6 +24,30 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/12/JM3_SRB_1080x1920-1-169x300.png",
       "lat": 45.245598,
       "lng": 19.842786
+    },
+    {
+      "id": "gabrijela-pejcev",
+      "title": "Gabrijela Pejčev",
+      "category": "Noćni provod",
+      "date": "2027-01-02",
+      "time": "21:00",
+      "location": "Novi Sad",
+      "url": "https://www.mojnovisad.com/navigator/gabrijela-pejcev/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2027/01/2-266x300.jpg",
+      "lat": 45.26553,
+      "lng": 19.8293059
+    },
+    {
+      "id": "vahicabi-2",
+      "title": "Vahicabi",
+      "category": "Noćni provod",
+      "date": "2027-01-02",
+      "time": "22:00",
+      "location": "PUBeraj",
+      "url": "https://www.mojnovisad.com/navigator/vahicabi-2/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2027/01/3-235x300.jpg",
+      "lat": 45.2566933,
+      "lng": 19.8456416
     },
     {
       "id": "arena-cineplex-repertoar-za-nedelju-34",
@@ -276,6 +264,18 @@
       "image_url": "https://www.mojnovisad.com/wp-content/uploads/2026/04/lutka-sa-kreveta-broj-21-snp-300x200.jpg",
       "lat": 45.2553613,
       "lng": 19.8430384
+    },
+    {
+      "id": "pticici-u-gerili",
+      "title": "PTIČIĆI U GERILI",
+      "category": "Koncert",
+      "date": "2027-01-14",
+      "time": "21:30",
+      "location": "Gerila Bar",
+      "url": "https://www.mojnovisad.com/navigator/pticici-u-gerili/",
+      "image_url": "https://www.mojnovisad.com/wp-content/uploads/2027/01/GERI-Copy-300x158.jpg",
+      "lat": 45.2570291,
+      "lng": 19.843874
     },
     {
       "id": "3d-angry-birds-film-3-sinh",
